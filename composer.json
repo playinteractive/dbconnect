@@ -1,13 +1,13 @@
 {
     "name": "stage/dbconnect",
     "type": "library",
-    "description": "Database connection for Stage Framework.",
+    "description": "Database connection and query management for Stage.",
     "homepage": "https://stage.work",
     "license": "MIT",
     "authors": [
         {
             "name": "Salvador Baqués",
-            "email": "salva@email5.com",
+            "email": "salva@email5.org",
             "homepage": "https://playinteractive.com",
             "role": "Developer"
         }
@@ -16,12 +16,11 @@
         "issues": "https://github.com/playinteractive/dbconnect/issues",
         "source": "https://github.com/playinteractive/dbconnect"
     },
-    "keywords": [
-        "mysqli", "php", "connection", "stage framework", "database", "connect", "db"
-    ],
+    "keywords": ["php", "stage", "mysql", "mariadb", "mysqli"],
     "minimum-stability": "stable",
     "require": {
-        "php": ">=5.0.0"
+        "php": ">=8.4",
+        "ext-mysqli": "*"
     },
     "autoload": {
         "psr-4": {
